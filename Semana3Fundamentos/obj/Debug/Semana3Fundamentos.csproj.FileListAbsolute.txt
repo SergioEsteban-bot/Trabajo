@@ -1,0 +1,8 @@
+C:\Users\UCLABRED18\Documents\Semana3Fundamentos\Semana3Fundamentos\bin\Debug\Semana3Fundamentos.exe.config
+C:\Users\UCLABRED18\Documents\Semana3Fundamentos\Semana3Fundamentos\bin\Debug\Semana3Fundamentos.exe
+C:\Users\UCLABRED18\Documents\Semana3Fundamentos\Semana3Fundamentos\bin\Debug\Semana3Fundamentos.pdb
+C:\Users\UCLABRED18\Documents\Semana3Fundamentos\Semana3Fundamentos\obj\Debug\Semana3Fundamentos.csproj.AssemblyReference.cache
+C:\Users\UCLABRED18\Documents\Semana3Fundamentos\Semana3Fundamentos\obj\Debug\Semana3Fundamentos.csproj.CoreCompileInputs.cache
+C:\Users\UCLABRED18\Documents\Semana3Fundamentos\Semana3Fundamentos\obj\Debug\Semana3Fundamentos.exe
+C:\Users\UCLABRED18\Documents\Semana3Fundamentos\Semana3Fundamentos\obj\Debug\Semana3Fundamentos.pdb
+C:\Users\UCLABRED18\Documents\Semana3Fundamentos\Semana3Fundamentos\obj\Debug\Semana3Fundamentos.exe.config
